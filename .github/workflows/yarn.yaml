@@ -9,6 +9,8 @@ permissions:
 
 jobs:
   check:
+    # Skip fork and Dependabot PRs where GITHUB_TOKEN is read-only (action fails on 403).
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
     runs-on: ubuntu-slim
     steps:
       - name: Checkout
