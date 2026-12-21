@@ -12,7 +12,7 @@ on:
 jobs:
   publish-techdocs-site:
     # Pinned: v16.0.0 needs TECHDOCS_AZURE_ACCOUNT_NAME, which isn't scoped to this repo. See #333.
-    uses: Staffbase/gha-workflows/.github/workflows/template_techdocs.yml@7a9993c3ebcc73857f3fc05b03014be6f7407230 # v20.9.0
+    uses: Staffbase/gha-workflows/.github/workflows/template_techdocs.yml@ce2265959db16544b074bd89b18cd7ec9110da8b # v21.0.0
     with:
       entity-name: plugins-client-sdk
     secrets:
